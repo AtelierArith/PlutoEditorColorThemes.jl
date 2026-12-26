@@ -13,6 +13,6 @@ v = VERSION
 isreleased = v.prerelease == ()
 if isreleased && v >= v"1.10"
     @testset "Code linting (JET.jl)" begin
-        JET.test_package(PlutoEditorColorThemes; target_defined_modules = true)
+        JET.test_package(PlutoEditorColorThemes)
     end
 end
